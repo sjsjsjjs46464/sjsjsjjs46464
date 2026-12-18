@@ -1,6 +1,6 @@
 ### Hi, I'm 走不完的路 👋
 
-Student at China University of Petroleum (Beijing). I build small, local-first tools that make AI chats and daily planning less annoying. 中国石油大学（北京）学生，做一些让 AI 对话和日程更顺手的小工具。
+I build small, local-first tools that make AI chats and daily planning less annoying. 做一些让 AI 对话和日程更顺手的小工具。
 
 | Project | What it does |
 | --- | --- |
